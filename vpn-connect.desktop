@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=VPN Connect
+Comment=Gerenciador de VPN GlobalProtect
+Exec=__INSTALL_DIR__/src/main.py
+Icon=network-vpn
+Terminal=false
+Categories=Network;
+X-GNOME-Autostart-enabled=true
+

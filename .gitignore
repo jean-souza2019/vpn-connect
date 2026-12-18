@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Testes e ferramentas de qualidade
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Ambientes virtuais e gerenciadores locais
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Empacotamento e artefatos gerados
+dist/
+build/
+*.egg-info/
+*.tar.gz
+*.deb
+
+# Configurações e dados locais do aplicativo
+settings.ini
+.config/
+*.log
+
+# IDEs e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
